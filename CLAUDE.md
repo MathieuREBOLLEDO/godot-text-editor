@@ -56,7 +56,7 @@ format des fichiers : FORMAT.md.
 
 ## Test
 - Chargement sans erreur, dans un jeu qui utilise l'addon (RoguePinball) :
-  `"G:\GameEngine\Godot 4.7.2\Godot_v4.7.2-stable_win64_console.exe" --headless --path "G:\Projects\Godot\RoguePinball" --quit`
+  `"G:\\GameEngine\\Godot 4.8\\Godot_v4.8-stable_win64_console.exe" --headless --path "G:\Projects\Godot\RoguePinball" --quit`
 - Tests automatiques : `.\tests\run_tests.ps1 -Dir res://addons/text_editor`
   dans un jeu qui a l'addon et le test runner. Quel test pour quel système :
   tests/impact.md ; une nouvelle fonction arrive avec ses tests et sa ligne.
